@@ -246,9 +246,9 @@ ________________(-BRAND-)_________________
 \x1b[1;96m   ➤ \x1b[1;97mCreator        : \x1b[1;96mADNAN RAJPOOT
 \x1b[1;96m   ➤ \x1b[1;97mOperated By    : \x1b[1;92mADNAN RAJPOOT 
 \x1b[1;96m   ➤ \x1b[1;97mTool Access    : \x1b[1;93mPAID
-\x1b[1;96m   ➤ \x1b[1;97mFacebook       : \x1b[1;91mprince.rajpoot.0077
+\x1b[1;96m   ➤ \x1b[1;97mFacebook       : \x1b[1;91m⟨❰❰⌈͢« ༑͟ -𝐀𝐃𝐍𝐀𝐍 𝐑𝐀𝐉𝐏𝐎𝐎𝐓 ꭗ.༑ »͢⌉͢ ❱❱⟩
 \x1b[1;96m   ➤ \x1b[1;97mWhatsApp       : \x1b[1;99m+923306346604
-\x1b[1;96m   ➤ \x1b[1;97mCurrent Version: \x1b[1;95m3.0.2
+\x1b[1;96m   ➤ \x1b[1;97mCurrent Version: \x1b[1;95m3.0.3
 \x1b[1;92m──────────────────────────────────────────────────''')
 
 def linex():
